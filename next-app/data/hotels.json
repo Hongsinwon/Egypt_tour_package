@@ -1,0 +1,38 @@
+[
+  {
+    "city": "카이로",
+    "name": "Tolip Gardens Hotel",
+    "detail": "4~5성급 · 1박 (2일차)",
+    "image": "/images/hotel-1.jpg"
+  },
+  {
+    "city": "아스완",
+    "name": "Obelisk Nile Hotel Aswan",
+    "detail": "4~5성급 · 1박 (3일차)",
+    "image": null
+  },
+  {
+    "city": "나일강",
+    "name": "MS Royal Beau Rivage",
+    "detail": "5성급 크루즈 · 3박 (4~6일차)",
+    "image": "/images/hotel-3.jpg"
+  },
+  {
+    "city": "룩소르",
+    "name": "Steigenberger Nile Palace",
+    "detail": "5성급 · 1박 (7일차)",
+    "image": "/images/hotel-4.jpg"
+  },
+  {
+    "city": "후르가다",
+    "name": "Pickalbatros Citadel Resort Sahl Hasheesh",
+    "detail": "5성급 올인클루시브 · 2박 (8~9일차)",
+    "image": "/images/hotel-5.jpg"
+  },
+  {
+    "city": "카이로",
+    "name": "Hilton Cairo Nile Maadi",
+    "detail": "5성급 · 1박 (10일차)",
+    "image": null
+  }
+]
